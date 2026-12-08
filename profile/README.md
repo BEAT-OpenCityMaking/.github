@@ -1,5 +1,4 @@
-
-![Illustrations of everyday urban mobility barriers connected by a continuous blue line](./beat-banner.webp)
+![Illustrations of everyday urban mobility barriers connected by a continuous blue line](./beat-banner.png)
 
 # BEAT - Building Equitable Accessibility Together
 
@@ -45,6 +44,6 @@ Individual repositories are maintained by their respective research teams and co
 
 <p align="center">
   <a href="https://opencitymaking.com">
-    <img src="./beat-lockup.webp" alt="BEAT — Open City-Making logo" width="300">
+    <img src="./beat-lockup.png" alt="BEAT — Open City-Making logo" width="300">
   </a>
 </p>
